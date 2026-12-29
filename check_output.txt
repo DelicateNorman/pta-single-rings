@@ -1,0 +1,25 @@
+-1 304 12
+16 787 12
+0 132 10
+1 147 9
+2 157 10
+3 193 10
+4 147 9
+5 147 9
+6 150 9
+7 161 9
+8 168 9
+9 175 9
+10 183 9
+11 190 9
+12 197 9
+13 207 9
+14 214 9
+15 230 9
+Tail and final comparisons passed
+Rejected a retained bound of 3 in two cases
+56 direct comparisons below 1e-7
+N 100003 polar, trace, bulk errors 0.000887 0.000713 0.157386
+N 10000001 polar, trace, bulk errors 9e-06 0.000296 0.04805
+N 1000000007 polar, trace, bulk errors 0.0 8e-06 0.017902
+24 prefix comparisons below 1e-18
